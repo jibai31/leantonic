@@ -1,0 +1,5 @@
+RewriteEngine On
+
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^leantonic\.fr$ [NC]
+RewriteRule ^ https://leantonic.fr%{REQUEST_URI} [R=301,L]
